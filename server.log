@@ -1,0 +1,10 @@
+2026-12-15 10:01:12 INFO User_101 logged in successfully
+2026-12-15 10:02:05 INFO Product_504 viewed by User_101
+2026-12-15 10:03:40 ERROR Payment gateway timeout for Order_9001
+2026-12-15 10:04:15 WARNING High memory usage detected on Server_A
+2026-12-15 10:05:22 INFO User_205 added item to cart
+2026-12-15 10:06:10 ERROR Database connection failed during checkout
+2026-12-15 10:07:00 INFO Order_9002 confirmed
+2026-12-15 10:08:45 ERROR Payment gateway timeout for Order_9003
+2026-12-15 10:09:30 WARNING API response latency exceeded 500ms
+2026-12-15 10:10:11 ERROR Out of stock exception for Product_889
